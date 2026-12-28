@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-21T20:14:37.335Z",
+ "updatedAt": "2026-12-28T21:30:09.403Z",
  "radiusMiles": 100,
  "checkedThisRun": 0,
  "waitingToBeChecked": 507,
- "apiCalls": 411,
+ "apiCalls": 235,
  "usage": {
   "month": "2026-12",
-  "calls": 1765,
+  "calls": 2000,
   "budget": 2000
  },
  "warning": "",
